@@ -1,0 +1,4 @@
+interface:
+  display_name: "H5 Promo Image Flow"
+  short_description: "Stepwise H5 promo hero, cards, and CTA prompts."
+  default_prompt: "Use $h5-promo-image-flow to turn my H5 campaign brief into a hero image, matching cards, and CTA image prompts."
