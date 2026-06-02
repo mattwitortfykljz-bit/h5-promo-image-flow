@@ -1,0 +1,7 @@
+assets/
+.git/
+.gitignore
+.DS_Store
+.clawhub/
+.clawdhub/
+node_modules/

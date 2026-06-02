@@ -24,6 +24,7 @@ Keep this repository public, or change those URLs to another stable public asset
 ```text
 .
 ├── SKILL.md
+├── .clawhubignore
 ├── agents/
 │   └── openai.yaml
 ├── assets/
@@ -62,4 +63,3 @@ clawhub skill publish /path/to/h5-promo-image-flow \
   --tags latest \
   --clawscan-note "Prompt-only image generation workflow skill. Contains SKILL.md instructions plus public reference image asset URLs; does not execute code or access external credentials."
 ```
-

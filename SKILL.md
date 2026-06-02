@@ -1,6 +1,7 @@
 ---
 name: h5-promo-image-flow
 description: Create step-by-step OpenAI Image generation prompts for mobile H5 promotional pages, including the top hero/theme image, matching section cards, button assets, and a fixed mascot/IP reference whose appearance must stay unchanged while actions can change. Use when the user wants to generate a Chinese H5 activity page visual system from prompts, especially recharge, coupon, lottery, gift, membership, marketing campaign, or gamified landing-page screenshots, and wants optional approval between each image-generation step.
+version: 1.0.0
 metadata:
   openclaw:
     tags:
