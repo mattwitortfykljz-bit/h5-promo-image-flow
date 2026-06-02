@@ -24,17 +24,17 @@ Turn a user's H5 campaign concept into a controlled image-generation workflow:
 5. Preserve the fixed mascot/IP appearance whenever the campaign uses a mascot.
 6. Keep the fixed mascot/IP out of standalone card assets unless the user explicitly overrides this rule.
 7. For full-page mockups, keep the top hero/subject image to about two-fifths of the page height and use clean gradient-only lower sections and card backgrounds.
-8. For recharge-page full mockups, target the human-designed operational H5 page style in `https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/human-reference-recharge-page.jpg`, not a full poster illustration.
+8. For recharge-page full mockups, target the human-designed operational H5 page style in `https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/human-reference-recharge-page.jpg`, not a full poster illustration.
 9. For hero/theme images, subtitles are allowed as plain text, but do not generate subtitle frames, ribbons, banners, capsules, or background strips.
 10. In full-page mockups, the lower activity/card container must overlap the hero and occlude the mascot's lower body/feet to create a foreground UI layer.
-11. Follow the typography hierarchy and size proportions in `https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/typography-reference-page.png` for all generated full pages and card prompts, but keep all text clean with no outline, shadow, extrusion, glow, or stroke effects.
+11. Follow the typography hierarchy and size proportions in `https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/typography-reference-page.png` for all generated full pages and card prompts, but keep all text clean with no outline, shadow, extrusion, glow, or stroke effects.
 12. Vary the fixed mascot's action by campaign theme while preserving the mascot's identity and proportions.
 
 Use the available OpenAI image-generation tool. When model choice is available, prefer `gpt-image-2`.
 
 ## Fixed Mascot/IP
 
-Use `https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/fixed-ip-mascot-turnaround.jpg` as the primary fixed mascot reference for every hero/theme image that includes the recurring IP, mascot, character, bird, owl, or the visual style shown in the provided sample. Use `https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/fixed-ip-mascot.png` as the secondary close-up style reference.
+Use `https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/fixed-ip-mascot-turnaround.jpg` as the primary fixed mascot reference for every hero/theme image that includes the recurring IP, mascot, character, bird, owl, or the visual style shown in the provided sample. Use `https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/fixed-ip-mascot.png` as the secondary close-up style reference.
 
 Preserve these identity traits:
 
@@ -59,7 +59,7 @@ Do not change:
 - Body color, eye style, beak color, wing color, or overall proportions.
 - The character into a realistic, furry, feathered, anime-human, or branded third-party character.
 
-When generating with image editing or image-reference support, attach or use `https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/fixed-ip-mascot-turnaround.jpg` for hero/theme images. If multiple references are supported, also attach `https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/fixed-ip-mascot.png` as a close-up style reference. When only text prompting is available, explicitly include the fixed identity traits and the instruction: "keep the mascot appearance identical to the turnaround reference; only change pose/action/accessories."
+When generating with image editing or image-reference support, attach or use `https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/fixed-ip-mascot-turnaround.jpg` for hero/theme images. If multiple references are supported, also attach `https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/fixed-ip-mascot.png` as a close-up style reference. When only text prompting is available, explicitly include the fixed identity traits and the instruction: "keep the mascot appearance identical to the turnaround reference; only change pose/action/accessories."
 
 ## Theme-Driven Mascot Action
 
@@ -109,7 +109,7 @@ When generating a complete H5 page mockup:
 
 ## Foreground Container Occlusion
 
-Use `https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/container-occlusion-reference.png` as the reference for the hero-to-card layering effect in complete page mockups.
+Use `https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/container-occlusion-reference.png` as the reference for the hero-to-card layering effect in complete page mockups.
 
 The lower activity/card container should behave like a foreground UI panel:
 
@@ -125,7 +125,7 @@ The lower activity/card container should behave like a foreground UI panel:
 
 Hero/theme images may contain the main campaign title and one subtitle/slogan line when the user provides or expects it. The subtitle must be plain text only.
 
-Use `https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/subtitle-no-frame-reference.png` as a negative reference: do not create the framed/ribbon subtitle treatment shown there.
+Use `https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/subtitle-no-frame-reference.png` as a negative reference: do not create the framed/ribbon subtitle treatment shown there.
 
 For hero prompts, explicitly say:
 
@@ -138,7 +138,7 @@ For hero prompts, explicitly say:
 
 ## Typography Reference
 
-Use `https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/typography-reference-page.png` as the typography hierarchy and size-ratio reference for all recharge H5 full pages, hero prompts, cards, and buttons. Use it for relative size, weight, slant, alignment, and hierarchy only; do not copy outline/shadow/3D effects.
+Use `https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/typography-reference-page.png` as the typography hierarchy and size-ratio reference for all recharge H5 full pages, hero prompts, cards, and buttons. Use it for relative size, weight, slant, alignment, and hierarchy only; do not copy outline/shadow/3D effects.
 
 Apply these text rules:
 
@@ -175,7 +175,7 @@ Avoid these typography errors:
 
 ## Human Reference Recharge Page Style
 
-Use `https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/human-reference-recharge-page.jpg` as the target style reference for recharge full-page mockups and recharge hero/card prompt sets.
+Use `https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/human-reference-recharge-page.jpg` as the target style reference for recharge full-page mockups and recharge hero/card prompt sets.
 
 Match these qualities:
 
@@ -183,14 +183,14 @@ Match these qualities:
 - Include app screenshot framing cues when making a full page: status bar area, back arrow, optional small rules tab, and bottom safe-area indicator if appropriate.
 - Keep the top area calm and structured: large title, optional plain subtitle, fixed mascot, limited decorative confetti, and a smooth light gradient background. Do not put the subtitle inside a ribbon, banner, capsule, or framed label.
 - Place the mascot below the title, partially tucked behind or visually connected to the lower activity container.
-- Make the lower activity container overlap and cover the mascot's lower body/feet, matching `https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/container-occlusion-reference.png`.
+- Make the lower activity container overlap and cover the mascot's lower body/feet, matching `https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/container-occlusion-reference.png`.
 - Use a large purple/lavender gradient activity container for the lower area, with a rounded top and subtle dot/texture only in the container itself.
 - Put a countdown row near the top of the lower container before the offer cards.
 - Stack three offer cards with consistent height, spacing, thick colored border, warm white interior, and strong left-to-right information hierarchy.
 - Keep card content mostly typographic: large offer numbers on the left, secondary reward line below, badge at top-left, CTA/status pill on the right, small price/note below the button.
 - Use restrained decorative elements in cards: at most a small coin icon near the offer text if needed; no large gift/coupon illustrations and no repeating background pattern.
 - Use stronger graphic typography for the title and offer numbers, but keep the overall page dense, readable, clean, flat, and production-like.
-- Follow the font hierarchy and size proportions in `https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/typography-reference-page.png`: bold italic display title, italic offer numbers, medium sans-serif countdown/body, bold white CTA text, small gray price notes. Keep all text effects flat: no outlines, shadows, glows, strokes, bevels, or extrusions. Keep characters in the same title uniform in size, baseline, slant, and style.
+- Follow the font hierarchy and size proportions in `https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/typography-reference-page.png`: bold italic display title, italic offer numbers, medium sans-serif countdown/body, bold white CTA text, small gray price notes. Keep all text effects flat: no outlines, shadows, glows, strokes, bevels, or extrusions. Keep characters in the same title uniform in size, baseline, slant, and style.
 
 Avoid these AI-poster traits:
 
@@ -248,7 +248,7 @@ For H5 promotional pages like recharge or gift activities, bias toward:
 - Use warm, soft, friendly colors with gentle contrast: purple, pink, yellow, cyan, orange, white highlights.
 - Rounded UI shapes, soft shadows, flat texture, subtle grain, confetti, soft glow.
 - Large Chinese display typography with bold, energetic strokes.
-- Follow `https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/typography-reference-page.png` typography hierarchy and size proportions for title, countdown, card offers, badges, buttons, notes, and agreement text, but render text cleanly without outline/shadow/stroke effects.
+- Follow `https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/typography-reference-page.png` typography hierarchy and size proportions for title, countdown, card offers, badges, buttons, notes, and agreement text, but render text cleanly without outline/shadow/stroke effects.
 - Safe text zones so important copy is not cropped and can be rebuilt in UI if needed.
 - For recharge full pages, follow the human reference style: mobile activity UI, purple lower container, countdown row, dense typographic cards, restrained decoration.
 
@@ -264,7 +264,7 @@ Main Chinese title: "[title]".
 Optional subtitle/slogan as plain text only: "[subtitle]".
 Do not place the subtitle in any frame, ribbon, banner, capsule, pill, plaque, label, badge, or background strip.
 Visual subject: [mascot/product/objects].
-If using the fixed mascot/IP, preserve the mascot from https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/fixed-ip-mascot-turnaround.jpg exactly: rounded cyan-blue body, small rounded ear-like top points, thick oval side profile, smooth back structure, large dark navy oval eyes with white highlights, small orange/yellow beak, yellow oval wings/arms, yellow feet/body accents, small yellow oval tail/body accent visible from the back; only change pose/action/accessories.
+If using the fixed mascot/IP, preserve the mascot from https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/fixed-ip-mascot-turnaround.jpg exactly: rounded cyan-blue body, small rounded ear-like top points, thick oval side profile, smooth back structure, large dark navy oval eyes with white highlights, small orange/yellow beak, yellow oval wings/arms, yellow feet/body accents, small yellow oval tail/body accent visible from the back; only change pose/action/accessories.
 Theme action: choose a pose, expression, wing/hand action, and held prop that match [theme]; keep mascot identity fixed but do not reuse the same default pose every time.
 Required hero style: healing cartoon illustration, flat textured illustration, grainy gradient color fills, soft natural color transitions, clear color-block edges, semi-transparent gradients that create a light airy feeling, warm healing childlike atmosphere, clean UI-safe layout.
 Composition: title centered in upper third, subject centered below title, decorative coins/confetti/gift elements around, leave lower edge visually blendable into card area.
@@ -286,7 +286,7 @@ Style inheritance: same palette, soft gradients, rounded rectangle, soft shadow,
 Card background rule: no decorative pattern and no object illustration on the card background; use only gradient color, solid/near-solid color fills, subtle texture, and clean color blocks.
 Mascot and decoration exclusion rule: do not include the fixed mascot/IP on this standalone card; no bird, no owl, no blue character, no animal character, no small character cameo; no coins, gifts, coupons, stars, ribbons, sparkles, confetti, icons, or decorative object patterns inside the card background.
 Layout: horizontal offer card, 650x180, thick colored border, white or warm light interior, button on right, main offer on left.
-Typography: follow https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/typography-reference-page.png hierarchy only; large bold italic offer text on the left, oversized italic bonus number, smaller bold secondary line, compact badge text, bold white CTA text, small light gray price/note under CTA. Keep text flat and clean: no outlines, shadows, glows, strokes, bevels, or 3D extrusion.
+Typography: follow https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/typography-reference-page.png hierarchy only; large bold italic offer text on the left, oversized italic bonus number, smaller bold secondary line, compact badge text, bold white CTA text, small light gray price/note under CTA. Keep text flat and clean: no outlines, shadows, glows, strokes, bevels, or 3D extrusion.
 Avoid: any mascot or character, any decorative object pattern, text outlines, text shadows, text strokes, extra unrelated text, unreadable small copy, watermarks, inconsistent palette.
 ```
 

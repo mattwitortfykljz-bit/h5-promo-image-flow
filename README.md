@@ -14,7 +14,7 @@ It is designed for recharge gifts, coupon campaigns, lottery pages, membership c
 ClawHub skill publishing currently uploads text files from a skill folder. This skill also depends on image references under `assets/`, so the `SKILL.md` and `references/prompt-contract.md` files point to GitHub raw URLs:
 
 ```text
-https://raw.githubusercontent.com/zhouyunying/h5-promo-image-flow/main/assets/...
+https://raw.githubusercontent.com/mattwitortfykljz-bit/h5-promo-image-flow/main/assets/...
 ```
 
 Keep this repository public, or change those URLs to another stable public asset host before publishing to ClawHub.
@@ -45,7 +45,7 @@ git init
 git add .
 git commit -m "Initial release"
 git branch -M main
-git remote add origin git@github.com:zhouyunying/h5-promo-image-flow.git
+git remote add origin git@github.com:mattwitortfykljz-bit/h5-promo-image-flow.git
 git push -u origin main
 ```
 
